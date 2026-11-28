@@ -58,7 +58,7 @@
 
     return ''+
       '<div class="header-inner">'+
-        '<a class="logo" href="index.html"><img class="logo-mark logo-classic" src="assets/img/logo-imde-classic-removebg-preview.png" alt="IMDE logo"><span class="logo-wordmark">IMDE</span></a>'+
+        '<a class="logo" href="index.html"><img class="logo-mark logo-classic" src="assets/img/contrate-melhor.jpeg" alt="Contrate Melhor logo"><span class="logo-wordmark">IMDE</span></a>'+
         '<button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">☰</button>'+
         '<nav class="nav" aria-label="Principal">'+items+
           '<div class="header-actions">'+
@@ -81,7 +81,7 @@
   function footerHTML(){
     return ''+
       '<div class="footer-grid">'+
-        '<div><img class="logo-mark logo-classic footer-logo" src="assets/img/logo-imde-classic-removebg-preview.png" alt="IMDE logo">'+
+        '<div><img class="logo-mark logo-classic footer-logo" src="assets/img/contrate-melhor.jpeg" alt="IMDE logo">'+
           '<p style="margin-top:14px;font-weight:900;font-size:26px;letter-spacing:-0.03em;color:#FFFFFF">IMDE</p>'+
           '<p style="font-weight:900;font-size:16px;text-transform:uppercase;color:#FFCF00;margin-top:4px">Reduced to the max.</p>'+
           '<p style="margin-top:12px;color:#FFFFFF;font-size:1.05rem;line-height:1.6;font-weight:500">Pioneirismo em psicometria preditiva suíça e ecossistema de inteligência artificial multi-agente desde 1996.</p>'+
