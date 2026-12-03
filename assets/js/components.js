@@ -58,7 +58,7 @@
 
     return ''+
       '<div class="header-inner">'+
-        '<a class="logo" href="index.html"><img class="logo-mark logo-classic" src="assets/img/logo-imde-classic-removebg-preview.png" alt="IMDE logo"><span class="logo-wordmark">IMDE</span></a>'+
+        '<a class="logo" href="index.html"><picture><source media="(max-width: 900px)" srcset="assets/img/contrate-melhor-noBackground.png"><img class="header-logo" src="assets/img/contrate-melhor-logo-name.png" alt="Contrate Melhor logo"></picture></a>'+
         '<button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">☰</button>'+
         '<nav class="nav" aria-label="Principal">'+items+
           '<div class="header-actions">'+
@@ -81,11 +81,10 @@
   function footerHTML(){
     return ''+
       '<div class="footer-grid">'+
-        '<div><img class="logo-mark logo-classic footer-logo" src="assets/img/logo-imde-classic-removebg-preview.png" alt="IMDE logo">'+
-          '<p style="margin-top:14px;font-weight:900;font-size:26px;letter-spacing:-0.03em;color:#FFFFFF">IMDE</p>'+
+        '<div><img class="logo-mark logo-classic footer-logo" src="assets/img/contrate-melhor-noBackground.png" alt="Contrate Melhor logo">'+
+          '<p style="margin-top:14px;font-weight:900;font-size:26px;letter-spacing:-0.03em;color:#FFFFFF">Contrate Melhor</p>'+
           '<p style="font-weight:900;font-size:16px;text-transform:uppercase;color:#FFCF00;margin-top:4px">Reduced to the max.</p>'+
           '<p style="margin-top:12px;color:#FFFFFF;font-size:1.05rem;line-height:1.6;font-weight:500">Pioneirismo em psicometria preditiva suíça e ecossistema de inteligência artificial multi-agente desde 1996.</p>'+
-          '<p style="margin-top:10px;font-size:0.95rem;color:#FFFFFF;line-height:1.5"><strong>Instituto Multidisciplinar de Desenvolvimento Executivo</strong><br>InSyst Master Data Experts AG</p>'+
         '</div>'+
         '<div><h4>Soluções &amp; Ciência</h4>'+
           '<a href="lean-recruiting.html">Lean Recruiting</a>'+
@@ -105,9 +104,10 @@
           '<a href="seja-parceiro.html" style="color:#FFCF00;font-weight:800">Seja um Parceiro Certificado →</a>'+
         '</div>'+
         '<div><h4>Contato &amp; Acesso</h4>'+
-          '<p style="font-size:1.02rem;color:#FFFFFF;line-height:1.6"><strong>InSyst Master Data Experts AG</strong><br>Hinterbergstrasse 18, CH-6312 Steinhausen — Suíça</p>'+
-          '<a href="mailto:ddt_imde@imde.net" style="margin-top:8px;color:#FFFFFF;font-size:1.05rem;font-weight:700">ddt_imde@imde.net</a>'+
-          '<a href="tel:+41793003116" style="color:#FFFFFF;font-size:1.05rem;font-weight:700">+41 79 300 31 16</a>'+
+          '<a href="mailto:carolina@contratemelhor.com.br" style="margin-top:8px;color:#FFFFFF;font-size:1.05rem;font-weight:700">carolina@contratemelhor.com.br</a>'+
+          '<a href="mailto:suporte@contratemelhor.com.br" style="margin-top:8px;color:#FFFFFF;font-size:1.05rem;font-weight:700">suporte@contratemelhor.com.br</a>'+
+          '<a href="tel:+55 11 92639-1220" style="color:#FFFFFF;font-size:1.05rem;font-weight:700">+55 11 92639-1220</a>'+
+          '<a href="tel:+55 43 99825-3287" style="color:#FFFFFF;font-size:1.05rem;font-weight:700">+55 43 99825-3287</a>'+
           '<div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">'+
             '<a href="login.html" class="btn btn-outline-white" style="padding:10px 18px;font-size:0.95rem">Login Datamanager</a>'+
             '<a href="contato.html" class="btn btn-yellow" style="padding:10px 18px;font-size:0.95rem">Diagnóstico Gratuito</a>'+
@@ -115,7 +115,7 @@
         '</div>'+
       '</div>'+
       '<div class="footer-bottom">'+
-        '<span>© '+new Date().getFullYear()+' IMDE / InSyst Master Data Experts AG. Todos os direitos reservados.</span>'+
+        '<span>© '+new Date().getFullYear()+' Contrate Melhor. Todos os direitos reservados.</span>'+
         '<span><a href="contato.html">Contato &amp; Impressum</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="suporte.html">Suporte</a> · <a href="videos.html">Vídeos</a> · <a href="seja-parceiro.html">Programa de Parceiros</a></span>'+
       '</div>';
   }
